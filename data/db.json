@@ -1,0 +1,244 @@
+{
+  "company": {
+    "legalName": "INVO STHIRAH FOODS HP LLP",
+    "brand": "Sthirah",
+    "address": "No. 620, Ashok Nagar, Sanniyasigundu, Kitchipalyam, Salem, Tamil Nadu – 636015",
+    "phone": "+91 93637 02560",
+    "email": "invosthirahfoodshpllp@gmail.com",
+    "gstin": "33AAWFN2551K1ZV",
+    "fssai": "12426018000042",
+    "stateCode": "33 - Tamil Nadu",
+    "countryOfOrigin": "India"
+  },
+  "orders": [
+    {
+      "invoiceId": "SIN/2026-2027/001",
+      "orderRef": "SIN/2026-2027/001",
+      "orderNumber": "SIN/2026-2027/001",
+      "initialOrderRef": "2026-001",
+      "paymentId": "pay_TXN101992",
+      "paymentRef": "pay_TXN101992",
+      "date": "2026-08-01",
+      "customerName": "Ramesh Kumar",
+      "customerEmail": "ramesh.k@gmail.com",
+      "phone": "9876543210",
+      "altPhone": "9123456789",
+      "address": "Door 12, Main Street, Salem, TN - 636015",
+      "state": "Tamil Nadu",
+      "items": "2KG Sthirah Cane Jaggery Powder",
+      "summary": "2KG Sthirah Cane Jaggery Powder",
+      "amount": 261.5,
+      "status": "Order Shipped",
+      "trackingId": "",
+      "hmacVerified": true,
+      "loginDetails": {
+        "email": "ramesh.k@gmail.com",
+        "phone": "9876543210",
+        "name": "Ramesh Kumar"
+      }
+    },
+    {
+      "orderRef": "ORD-QA-001",
+      "invoiceId": "Pending",
+      "customerName": "QA Test Customer",
+      "customerEmail": "qa@sthirah.in",
+      "phone": "9876543210",
+      "address": "12 Test St, Salem, Tamil Nadu - 636015",
+      "state": "Tamil Nadu",
+      "amount": 450,
+      "status": "Cancelled",
+      "paymentId": "pay_TXN_QA_001",
+      "promoCode": "QATEST10",
+      "discountAmount": 50,
+      "items": [
+        {
+          "name": "Sthirah Cane Jaggery Powder",
+          "qty": 4,
+          "price": 110,
+          "mrp": 136,
+          "hsn": "17011490",
+          "tax": 5
+        }
+      ],
+      "trackingId": "",
+      "refundId": "rfnd_fca24940d1f10c35",
+      "refundStatus": "Refund Processed (Test Mode)",
+      "refundAmount": 450,
+      "refundDate": "2026-12-14T12:52:21.614Z",
+      "lastUpdated": "2026-12-14T12:52:21.614Z"
+    },
+    {
+      "orderRef": "SIN/2026-2027/002",
+      "invoiceId": "SIN/2026-2027/002",
+      "customerName": "Ananya Sharma",
+      "customerEmail": "ananya@gmail.com",
+      "phone": "9765432109",
+      "address": "B-402, Sea View Apartments, Bandra West, Mumbai, MH - 400050",
+      "state": "Maharashtra",
+      "amount": 570,
+      "status": "Cancelled",
+      "paymentId": "pay_TXN108442",
+      "promoCode": "QAPROMO10",
+      "discountAmount": 50,
+      "date": "2026-08-13",
+      "items": "4KG Sthirah Cane Jaggery Powder",
+      "orderNumber": "SIN/2026-2027/002",
+      "lastUpdated": "2026-12-14T12:30:55.614Z",
+      "refundId": "rfnd_ca7486b6e909dcee",
+      "refundStatus": "Refund Processed (Test Mode)",
+      "paymentRef": "pay_TXN108442",
+      "summary": "4KG Sthirah Cane Jaggery Powder",
+      "initialOrderRef": "2026-002",
+      "altPhone": "9001122334",
+      "trackingId": "",
+      "hmacVerified": true,
+      "loginDetails": {
+        "email": "ananya@gmail.com",
+        "phone": "9765432109",
+        "name": "Ananya Sharma"
+      },
+      "refundAmount": 570,
+      "refundDate": "2026-12-14T12:30:55.618Z"
+    },
+    {
+      "orderRef": "SIN/2026-2027/003",
+      "invoiceId": "SIN/2026-2027/003",
+      "customerName": "QA Live Customer 2",
+      "customerEmail": "qalive2@sthirah.in",
+      "phone": "9876543210",
+      "address": "Door 12, Gandhi Road, Ashok Nagar, Near Temple, Salem, Tamil Nadu - 636015",
+      "state": "Tamil Nadu",
+      "amount": 550,
+      "status": "Order Delivered",
+      "paymentId": "pay_TXN_QA_LIVE_2",
+      "date": "2026-12-14",
+      "items": [
+        {
+          "name": "Sthirah Cane Jaggery Powder",
+          "qty": 4,
+          "price": 110,
+          "mrp": 136,
+          "hsn": "17011490",
+          "tax": 5
+        }
+      ],
+      "orderNumber": "SIN/2026-2027/003",
+      "lastUpdated": "2026-12-14T13:10:55.132Z",
+      "trackingId": "TRK-QA-002",
+      "deliveryDate": "2026-12-14"
+    },
+    {
+      "orderRef": "SIN/2026-2027/004",
+      "invoiceId": "SIN/2026-2027/004",
+      "customerName": "QA Cancel Customer",
+      "customerEmail": "qacancel@sthirah.in",
+      "phone": "9876543210",
+      "address": "Door 12, Gandhi Road, Ashok Nagar, Near Temple, Salem, Tamil Nadu - 636015",
+      "state": "Tamil Nadu",
+      "amount": 550,
+      "status": "Cancelled",
+      "paymentId": "pay_TXN_QA_CANCEL_3",
+      "date": "2026-12-14",
+      "items": [
+        {
+          "name": "Sthirah Cane Jaggery Powder",
+          "qty": 4,
+          "price": 110,
+          "mrp": 136,
+          "hsn": "17011490",
+          "tax": 5
+        }
+      ],
+      "orderNumber": "SIN/2026-2027/004",
+      "lastUpdated": "2026-12-14T13:19:07.214Z",
+      "trackingId": "",
+      "refundId": "rfnd_8fe2bcb25c1031d0",
+      "refundStatus": "Refund Processed (Test Mode)",
+      "refundAmount": 550,
+      "refundDate": "2026-12-14T13:19:07.218Z"
+    }
+  ],
+  "customers": [
+    {
+      "id": "cust_1797271592204",
+      "name": "Ananya Sharma",
+      "email": "ananya@gmail.com",
+      "phone": "9765432109",
+      "address": "B-402, Sea View Apartments, Bandra West, Mumbai, MH - 400050",
+      "lastOrder": "SIN/2026-2027/002",
+      "lastOrderDate": "2026-08-13",
+      "loginDetails": {
+        "email": "ananya@gmail.com",
+        "phone": "9765432109",
+        "name": "Ananya Sharma"
+      },
+      "totalOrders": 1,
+      "totalSpent": 570
+    },
+    {
+      "id": "cust_1797271592196",
+      "name": "Ramesh Kumar",
+      "email": "ramesh.k@gmail.com",
+      "phone": "9876543210",
+      "address": "Door 12, Main Street, Salem, TN - 636015",
+      "lastOrder": "SIN/2026-2027/001",
+      "lastOrderDate": "2026-08-01",
+      "loginDetails": {
+        "email": "ramesh.k@gmail.com",
+        "phone": "9876543210",
+        "name": "Ramesh Kumar"
+      },
+      "totalOrders": 5,
+      "totalSpent": 2361.5
+    }
+  ],
+  "reviews": [
+    {
+      "id": 1,
+      "author": "Karthik Raja",
+      "customer": "Karthik Raja",
+      "orderNumber": "SIN/2026-2027/001",
+      "verifiedBuyer": true,
+      "rating": 5,
+      "date": "2026-08-05",
+      "title": "Authentic Farm Fresh Quality!",
+      "comment": "The natural caramel flavor is unmistakable. Very glad to find Chemical-free jaggery powder without chemical additives.",
+      "status": "Approved"
+    },
+    {
+      "id": 2,
+      "author": "Priya Sundaram",
+      "customer": "Priya Sundaram",
+      "orderNumber": "SIN/2026-2027/002",
+      "verifiedBuyer": true,
+      "rating": 5,
+      "date": "2026-08-18",
+      "title": "Excellent Packaging and Fast Shipping",
+      "comment": "Individual 500g unit packaging makes it very easy to store. Delivered quickly in Chennai.",
+      "status": "Approved"
+    }
+  ],
+  "activityLogs": [],
+  "abandonedCarts": [],
+  "products": [
+    {
+      "name": "Sthirah Cane Jaggery Powder",
+      "price": 110,
+      "mrp": 136,
+      "tax": 5,
+      "hsn": "17011490",
+      "stock": 552,
+      "category": "Jaggery Powder",
+      "variant": "500G Pack",
+      "img": "Sthirah Jaggery Powder 500g Front.jpeg",
+      "images": [
+        "Sthirah Jaggery Powder 500g Front.jpeg",
+        "Sthirah Jaggery Powder 500g Back.jpg",
+        "Sthirah Jaggery Powder Nutrition Information .png"
+      ],
+      "desc": "Prepared directly from sugarcane juice harvested on our farm in Salem. Retains natural molasses and essential minerals without added refining agents. Shipped In Individual 500g unit packaging."
+    }
+  ],
+  "promoCodes": [],
+  "lastUpdated": "2026-12-14T17:15:49.725Z"
+}

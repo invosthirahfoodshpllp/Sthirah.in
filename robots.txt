@@ -1,0 +1,33 @@
+# Sthirah E-Commerce Crawling & Indexing Rules
+User-agent: *
+Allow: /
+Allow: /index.html
+Allow: /sitemap.xml
+Allow: /robots.txt
+Allow: /*.png$
+Allow: /*.jpg$
+Allow: /*.jpeg$
+Allow: /*.webp$
+Allow: /Logo%202.png
+Allow: /Sthirah%20Jaggery%20Powder%20500g%20Front.jpeg
+Allow: /Sthirah%20Jaggery%20Powder%20500g%20Back.jpg
+Allow: /Sthirah%20Jaggery%20Powder%20Nutrition%20Information%20.png
+Allow: /Sthirah%20Poster%204.png
+Allow: /pradheep_signature.png
+
+# Specific search engine bots
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+# Disallow Private Admin Console & Server Internal Endpoints
+Disallow: /admin
+Disallow: /admin/*
+Disallow: /api/admin/*
+Disallow: /server/*
+
+# XML Sitemap Directive
+Sitemap: https://sthirah.in/sitemap.xml
+Sitemap: https://www.sthirah.in/sitemap.xml
